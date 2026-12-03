@@ -1,0 +1,27 @@
+# ---------------------------------------------------------------------------
+# Student data: never commit backups, extracted backups or generated workbooks.
+# These contain FERPA-protected education records.
+# ---------------------------------------------------------------------------
+Inbox/
+Outbox/
+*.mbz
+*.MBZ
+backup-moodle2-*/
+*.xlsx
+*.xls
+*.csv
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
